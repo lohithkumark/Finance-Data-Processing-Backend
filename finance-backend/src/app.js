@@ -16,10 +16,10 @@ connectDB();
 app.use(cors());
 app.use(express.json());
 
-// ✅ PUBLIC
+// PUBLIC
 app.use("/auth", authRoutes);
 
-// ✅ PROTECTED (handled inside routes)
+// PROTECTED (handled inside routes)
 app.use("/users", userRoutes);
 app.use("/records", recordRoutes);
 app.use("/dashboard", dashboardRoutes);
